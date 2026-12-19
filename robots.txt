@@ -1,0 +1,7 @@
+# VALDR - https://valdr.agency
+User-agent: *
+Allow: /
+
+# No crawl delay needed; the site is a single static page.
+
+Sitemap: https://valdr.agency/sitemap.xml
